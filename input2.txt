@@ -1,0 +1,6 @@
+NAME                          READY   STATUS             RESTARTS   AGE
+nginx-deployment-5d69f5f4c7-abc12   1/1     Running            0          2d
+nginx-deployment-5d69f5f4c7-def34   0/1     CrashLoopBackOff   5          1d
+redis-7f6c445d9d-ghi56              1/1     Running            2          3d
+api-server-59df78dcbf-jkl78         1/1     Running            0          5d
+worker-7d4f566df-xyz99              0/1     Pending            0          10h
